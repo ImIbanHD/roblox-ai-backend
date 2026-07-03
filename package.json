@@ -1,0 +1,17 @@
+{
+  "name": "roblox-ai-backend",
+  "version": "1.0.0",
+  "description": "Backend seguro para IA en Roblox",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "openai": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
